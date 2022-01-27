@@ -1,0 +1,1 @@
+Galna kossor lever glatt på åkern i norra Stockholm. Finns även stöd att man kan skapa långa meningar i detta system. Men egentligen fungerar det så att man alltid får ut en text som fungerar att stoppa in i ett dokument. Maria frågade skarpt; "Vad håller du på med?".
